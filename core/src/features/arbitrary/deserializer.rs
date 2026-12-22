@@ -9,7 +9,7 @@ use arbitrary::{Arbitrary, Unstructured};
 use bigdecimal::BigDecimal;
 use bytebuffer::ByteBuffer;
 use num_bigint::BigInt;
-use temporal_rs::Instant;
+use temporal::Instant;
 
 #[cfg(feature = "documents")]
 use crate::features::documents::Document;
