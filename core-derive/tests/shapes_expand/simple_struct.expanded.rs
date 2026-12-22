@@ -164,7 +164,7 @@ pub struct SimpleStructBuilder {
 #[automatically_derived]
 impl ::core::clone::Clone for SimpleStructBuilder {
     #[inline]
-    fn clone(&self) -> SimpleStructBuilder {
+    fn clone(&self) -> Self {
         SimpleStructBuilder {
             field_a: ::core::clone::Clone::clone(&self.field_a),
             field_b: ::core::clone::Clone::clone(&self.field_b),
@@ -381,7 +381,7 @@ impl ::core::marker::StructuralPartialEq for SimpleStruct {}
 #[automatically_derived]
 impl ::core::cmp::PartialEq for SimpleStruct {
     #[inline]
-    fn eq(&self, other: &SimpleStruct) -> bool {
+    fn eq(&self, other: &Self) -> bool {
         self.field_b == other.field_b && self.field_a == other.field_a
             && self.field_c == other.field_c
     }
@@ -389,7 +389,7 @@ impl ::core::cmp::PartialEq for SimpleStruct {
 #[automatically_derived]
 impl ::core::clone::Clone for SimpleStruct {
     #[inline]
-    fn clone(&self) -> SimpleStruct {
+    fn clone(&self) -> Self {
         SimpleStruct {
             field_a: ::core::clone::Clone::clone(&self.field_a),
             field_b: ::core::clone::Clone::clone(&self.field_b),
@@ -516,7 +516,7 @@ pub struct NestedBuilder {
 #[automatically_derived]
 impl ::core::clone::Clone for NestedBuilder {
     #[inline]
-    fn clone(&self) -> NestedBuilder {
+    fn clone(&self) -> Self {
         NestedBuilder {
             field_d: ::core::clone::Clone::clone(&self.field_d),
         }
@@ -691,14 +691,14 @@ impl ::core::marker::StructuralPartialEq for Nested {}
 #[automatically_derived]
 impl ::core::cmp::PartialEq for Nested {
     #[inline]
-    fn eq(&self, other: &Nested) -> bool {
+    fn eq(&self, other: &Self) -> bool {
         self.field_d == other.field_d
     }
 }
 #[automatically_derived]
 impl ::core::clone::Clone for Nested {
     #[inline]
-    fn clone(&self) -> Nested {
+    fn clone(&self) -> Self {
         Nested {
             field_d: ::core::clone::Clone::clone(&self.field_d),
         }

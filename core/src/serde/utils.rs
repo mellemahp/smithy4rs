@@ -7,7 +7,7 @@ use std::marker::PhantomData;
 use bigdecimal::BigDecimal;
 use bytebuffer::ByteBuffer;
 use num_bigint::BigInt;
-use temporal_rs::Instant;
+use temporal::Instant;
 
 use crate::{
     schema::Schema,
