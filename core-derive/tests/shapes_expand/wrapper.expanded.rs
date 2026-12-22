@@ -305,14 +305,14 @@ impl ::core::marker::StructuralPartialEq for SimpleTrait {}
 #[automatically_derived]
 impl ::core::cmp::PartialEq for SimpleTrait {
     #[inline]
-    fn eq(&self, other: &SimpleTrait) -> bool {
+    fn eq(&self, other: &Self) -> bool {
         self.0 == other.0
     }
 }
 #[automatically_derived]
 impl ::core::clone::Clone for SimpleTrait {
     #[inline]
-    fn clone(&self) -> SimpleTrait {
+    fn clone(&self) -> Self {
         SimpleTrait(::core::clone::Clone::clone(&self.0))
     }
 }
