@@ -51,7 +51,7 @@ pub use indexmap::IndexMap;
 #[doc(hidden)]
 pub use num_bigint::BigInt;
 #[doc(hidden)]
-pub use temporal_rs::Instant;
+pub use temporal::Instant;
 #[doc(hidden)]
 pub use std::borrow::Cow;
 

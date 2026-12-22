@@ -231,12 +231,12 @@ const _: () = {
 #[automatically_derived]
 impl ::core::clone::Clone for TestEnum {
     #[inline]
-    fn clone(&self) -> TestEnum {
+    fn clone(&self) -> Self {
         match self {
-            TestEnum::A(__self_0) => TestEnum::A(::core::clone::Clone::clone(__self_0)),
-            TestEnum::B(__self_0) => TestEnum::B(::core::clone::Clone::clone(__self_0)),
-            TestEnum::C => TestEnum::C,
-            TestEnum::Unknown(__self_0) => {
+            Self::A(__self_0) => TestEnum::A(::core::clone::Clone::clone(__self_0)),
+            Self::B(__self_0) => TestEnum::B(::core::clone::Clone::clone(__self_0)),
+            Self::C => TestEnum::C,
+            Self::Unknown(__self_0) => {
                 TestEnum::Unknown(::core::clone::Clone::clone(__self_0))
             }
         }
